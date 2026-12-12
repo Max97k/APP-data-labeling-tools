@@ -83,3 +83,7 @@ lint/generated/
 lint/outputs/
 lint/tmp/
 # lint/reports/
+
+# Compliance exclusions
+google-services.json
+app/google-services.json

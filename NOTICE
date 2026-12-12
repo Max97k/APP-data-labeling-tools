@@ -1,0 +1,9 @@
+APP-data-labeling-tools
+Copyright 2026 Max97k
+
+Derived in part from the Google ML Kit Object Detection Android codelab
+(Apache License, Version 2.0).
+
+Firebase configuration (app/google-services.json) is excluded from source control.
+Copy app/google-services.json.example to app/google-services.json and fill in your
+own Firebase project credentials before building.
