@@ -7,7 +7,7 @@ English | [繁體中文](README_zh.md)
 [![ML Kit](https://img.shields.io/badge/AI%20Engine-Google%20ML%20Kit%2016.2.3-blue.svg)](https://developers.google.com/ml-kit)
 [![Firebase](https://img.shields.io/badge/Cloud-Firebase%20Storage%20%7C%20RTDB-orange.svg)](https://firebase.google.com/)
 [![Build Tool](https://img.shields.io/badge/Build-Gradle%206.5+-lightblue.svg)](https://gradle.org/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+[![License: All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-red.svg)](LICENSE)
 
 An intelligent, on-device data labeling and annotation application for Android devices. Built with **Kotlin**, **Google ML Kit (Object Detection & Tracking)**, and **Firebase Cloud Services**, this tool allows computer vision engineers and dataset annotators to capture images, automatically detect objects, extract bounding-box ROIs (Regions of Interest), assign multi-class labels, and stream synchronized datasets directly to cloud storage.
 
@@ -268,10 +268,10 @@ Watch the complete demonstration walkthrough on YouTube:
 - **Android®** and **Google ML Kit™** are trademarks of Google LLC.
 - **Firebase®** is a registered trademark of Google LLC.
 - **Kotlin®** is a trademark of the Kotlin Foundation.
-- This repository is an independent open-source developer project and is not officially affiliated with or endorsed by Google LLC.
+- This repository is an independent developer project and is not officially affiliated with or endorsed by Google LLC.
 
 ---
 
 ## License
 
-This project is distributed under the [Apache License, Version 2.0](https://www.apache.org/licenses/LICENSE-2.0).
+Copyright (c) 2026 Max97k. [All Rights Reserved](LICENSE). Third-party derived components (e.g., Google ML Kit codelab) remain under their original Apache License 2.0 — see [NOTICE](NOTICE).

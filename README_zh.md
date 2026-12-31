@@ -7,7 +7,7 @@
 [![ML Kit](https://img.shields.io/badge/AI%20Engine-Google%20ML%20Kit%2016.2.3-blue.svg)](https://developers.google.com/ml-kit)
 [![Firebase](https://img.shields.io/badge/Cloud-Firebase%20Storage%20%7C%20RTDB-orange.svg)](https://firebase.google.com/)
 [![Build Tool](https://img.shields.io/badge/Build-Gradle%206.5+-lightblue.svg)](https://gradle.org/)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://www.apache.org/licenses/LICENSE-2.0)
+[![授權：All Rights Reserved](https://img.shields.io/badge/License-All_Rights_Reserved-red.svg)](LICENSE)
 
 專為 Android 行動裝置設計的智慧邊緣端影像資料標記與邊界框（Bounding Box）標註工具。系統採用 **Kotlin** 語言開發，結合 **Google ML Kit（物件偵測與追蹤 API）** 以及 **Firebase 雲端服務**，讓電腦視覺工程師與標記人員在實體場域能直接以手機完成照片拍攝、本機邊緣端 AI 自動偵測、感興趣區域（ROI）特寫裁切、多層級標籤輸入，並無縫將資料同步至雲端資料庫。
 
@@ -268,10 +268,10 @@ adb install -r app/build/outputs/apk/debug/app-debug.apk
 - **Android®** 與 **Google ML Kit™** 為 Google LLC 之商標。
 - **Firebase®** 為 Google LLC 之註冊商標。
 - **Kotlin®** 為 Kotlin Foundation 之商標。
-- 本專案為獨立開源行動工具開發專案，非由 Google LLC 官方發布或商業背書。
+- 本專案為獨立行動工具開發專案，非由 Google LLC 官方發布或商業背書。
 
 ---
 
 ## 授權條款
 
-本專案依據 [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) 條款開源發布。
+Copyright (c) 2026 Max97k. 保留所有權利 ([All Rights Reserved](LICENSE))。衍生自第三方之組件（例如 Google ML Kit codelab）仍依其原 Apache License 2.0 條款授權 — 詳見 [NOTICE](NOTICE)。
